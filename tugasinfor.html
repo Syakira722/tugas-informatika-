@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduSmart School</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+}
+
+header {
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+}
+
+header h1 {
+  font-size: 22px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffd369;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.btn {
+  margin-top: 25px;
+  padding: 12px 25px;
+  border: none;
+  background: #ffd369;
+  color: black;
+  font-weight: bold;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  transform: scale(1.05);
+}
+
+.section {
+  padding: 60px 50px;
+  background: white;
+  color: #333;
+}
+
+.section h3 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 28px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>EduSmart School</h1>
+  <nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#program">Program</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Sekolah Modern & Inspiratif</h2>
+  <p>Membangun generasi cerdas, kreatif, dan berkarakter.</p>
+  <button class="btn" onclick="showAlert()">Daftar Sekarang</button>
+</section>
+
+<section class="section" id="tentang">
+  <h3>Tentang Kami</h3>
+  <p style="text-align:center; max-width:700px; margin:auto;">
+    EduSmart School adalah sekolah berbasis teknologi yang fokus pada pengembangan akademik
+    dan karakter siswa. Kami menyediakan lingkungan belajar yang nyaman dan inovatif.
+  </p>
+</section>
+
+<section class="section" id="program" style="background:#f9f9f9;">
+  <h3>Program Unggulan</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>Kelas Digital</h4>
+      <p>Pembelajaran berbasis teknologi dengan fasilitas modern.</p>
+    </div>
+    <div class="card">
+      <h4>Ekstrakurikuler</h4>
+      <p>Beragam kegiatan seperti coding, olahraga, dan seni.</p>
+    </div>
+    <div class="card">
+      <h4>Bimbingan Karakter</h4>
+      <p>Membentuk siswa berintegritas dan bertanggung jawab.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="kontak">
+  <h3>Kontak</h3>
+  <p style="text-align:center;">
+    Email: info@edusmart.sch.id <br>
+    Telp: 0812-3456-7890
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 EduSmart School. All Rights Reserved.</p>
+</footer>
+
+<script>
+function showAlert() {
+  alert("Terima kasih sudah tertarik mendaftar di EduSmart School!");
+}
+</script>
+
+</body>
+</html>
